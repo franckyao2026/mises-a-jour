@@ -1,0 +1,70 @@
+FICHE DE VENTE CHARIOW (à copier-coller)
+Remplacez les textes entre crochets.
+
+======================================================
+PRODUIT 1 : ASSISTANT RAPPORT PEV
+======================================================
+Titre :
+Assistant rapport PEV : votre rapport de vaccination sans calculs à la main
+
+Description :
+Chaque fin de mois, vous additionnez les doses, calculez les couvertures et vérifiez les stocks à la main ? Cet assistant le fait pour vous.
+
+Vous saisissez les doses, les flacons ouverts et les stocks. L'application calcule :
+- les totaux par antigène et par âge
+- les couvertures vaccinales
+- les taux de perte
+- les stocks de fin de mois
+
+Elle signale aussi les erreurs avant l'envoi : stock négatif, plus de doses administrées que de doses ouvertes, températures hors norme.
+
+Vous recevez :
+- l'application (1 fichier, pour ordinateur)
+- le guide d'installation en PDF
+
+Bon à savoir :
+- fonctionne sans Internet, avec Microsoft Edge ou Google Chrome
+- vos données restent sur votre ordinateur
+- pour ordinateur seulement, pas pour téléphone
+- produit un récapitulatif Excel à reporter sur le formulaire de votre district
+- outil indépendant, non officiel, sans lien avec le Ministère de la Santé
+
+Une licence = un centre de santé.
+Aide : [votre numéro WhatsApp]
+
+======================================================
+PRODUIT 2 : ASSISTANT RAPPORT SIG
+======================================================
+Titre :
+Assistant rapport SIG : les tableaux du mois se remplissent tout seuls
+
+Description :
+Fini le dépouillement du registre en fin de mois. Vous enregistrez chaque passage au fil des jours, et les tableaux se remplissent seuls.
+
+L'application :
+- classe chaque patient par âge et par sexe
+- remplit les tableaux de consultation, CPN, accouchement, nutrition, VIH, PF et morbidité
+- vérifie la cohérence entre les tableaux
+- prépare aussi la fiche UNTA, la mise au sein précoce et l'état de redevance
+
+Vous recevez :
+- l'application (1 fichier, pour ordinateur)
+- le guide d'installation en PDF
+
+Bon à savoir :
+- fonctionne sans Internet, avec Microsoft Edge ou Google Chrome
+- aucun nom de patient n'est demandé
+- vos données restent sur votre ordinateur
+- pour ordinateur seulement, pas pour téléphone
+- produit un récapitulatif PDF ou CSV à reporter sur le formulaire de votre district
+- outil indépendant, non officiel, sans lien avec le Ministère de la Santé
+
+Une licence = un centre de santé.
+Aide : [votre numéro WhatsApp]
+
+======================================================
+CE QUE VOUS RECEVEZ PAR VENTE (commission Chariow de 15 %)
+======================================================
+Prix  3 000 F  ->  vous recevez  2 550 F
+Prix  5 000 F  ->  vous recevez  4 250 F
+Prix 10 000 F  ->  vous recevez  8 500 F
